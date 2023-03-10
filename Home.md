@@ -8,6 +8,7 @@
 * [Gitflow van het project](https://github.com/Casdegraaff/BoswandelingProjectProef/wiki/Gitflow)
 * [Notulen](https://github.com/Casdegraaff/BoswandelingProjectProef/wiki/Notulen)
 * [Agile planning](https://github.com/Casdegraaff/BoswandelingProjectProef/wiki/Agile-Planning)
+* [Visual sheets](https://github.com/Casdegraaff/BoswandelingProjectProef/wiki/Visual-Sheets)
 
 
 
