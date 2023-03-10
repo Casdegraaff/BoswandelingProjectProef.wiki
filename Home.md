@@ -1,4 +1,4 @@
-**Examen wiki**
+# Examen wiki
 ***
 _Hier vind je de links naar de volgende producten:_
 * [Functioneel ontwerp van de game](https://github.com/Casdegraaff/BoswandelingProjectProef/wiki/Functioneel-Ontwerp)
