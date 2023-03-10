@@ -1,2 +1,2 @@
-**Code Conventions:**
+# Code Conventions
 ***
