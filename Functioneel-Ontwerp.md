@@ -1,5 +1,6 @@
 # Functioneel Ontwerp
 ***
+## Conecept
 Het concept is om een boswandeling meer interactief te maken voor kinderen tussen de 4 en 12 jaar. Om de boswandeling meer interactief te maken word er via de telefoon. Het idee van ons is dat de kinderen punten zijn op een kaart waar ze naar toe kunnen lopen en erop drukken. Het moment dat een kind op een knop drukt er start een spelletje. Wij hebben de spelletjes Memory, Puzzel & Nootenvanger. 
 ***
 ## Minigames
