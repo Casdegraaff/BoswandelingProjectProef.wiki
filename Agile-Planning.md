@@ -1,2 +1,2 @@
-**Agile planning:**
+# Agile planning
 ***
