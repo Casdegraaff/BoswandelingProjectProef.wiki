@@ -9,3 +9,6 @@
 
 ## Hoe wij bepaalde issues hebben opgelost:
 * ### **Merge errors**
+  De meeste errors waren meta files die ook opgelost konden worden met GitHub zelf.  
+  Als wij een merge error kregen in het project zelf werd dit opgelost door een aparte branch ervoor aan te maken en het daarop te fixen.  
+  
