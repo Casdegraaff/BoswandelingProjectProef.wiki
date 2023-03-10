@@ -6,3 +6,4 @@
 ## Puzzel:
 
 ## Memory:
+![Memory visual sheet](https://cdn.discordapp.com/attachments/744949183479283785/1083778257834479706/Algorithm_flowchart_example.png)
