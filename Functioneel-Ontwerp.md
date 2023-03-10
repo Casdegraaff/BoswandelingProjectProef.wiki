@@ -1,2 +1,14 @@
 # Functioneel Ontwerp
 ***
+# Het concept is om een boswandeling meer interactief te maken voor kinderen tussen de 4 en 12 jaar. Om de boswandeling meer interactief te maken word er via de telefoon. Het idee van ons is dat de kinderen punten zijn op een kaart waar ze naar toe kunnen lopen en erop drukken. Het moment dat een kind op een punt drukt er een spelletje start. Wij hebben de spelletjes Memory, Puzzel & Nootenvanger. 
+***
+
+* De eerste minigame is de puzzel. De puzzel bestaat uit 16 stukjes je sleept de stukjes naar de juiste plek. Als je het puzzelstukje loslaat op het juiste snapt hij vast. 
+
+* De tweede minigame is de Memory. De memory bestaat uit negen kaarten met verschillende dieren erop. Als je 2 dezelfde omdraait blijven ze omgedraaid en krijg je een punt. Als je niet dezelfde draait hij ze weer terug. 
+
+* De laaste minigame is de nootenvanger bij de nootenvanger heb je eekhoorn met een mandje die nootjes moet vangen. Van de taken van boven vallen de nootjes naar beneden. Als je 30 nootjes hebt gevangen win je de game
+
+Aan het eind van ieder spel wat je hebt gewonnen krijg je een hint voor het raadsel 
+
+
