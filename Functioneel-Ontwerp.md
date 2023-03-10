@@ -5,9 +5,9 @@ Het concept is om een boswandeling meer interactief te maken voor kinderen tusse
 
 * De eerste minigame is de puzzel. De puzzel bestaat uit 16 stukjes je sleept de stukjes naar de juiste plek. Als je het puzzelstukje loslaat op het juiste snapt hij vast. 
 
-* De tweede minigame is de Memory. De memory bestaat uit negen kaarten met verschillende dieren erop. Als je 2 dezelfde omdraait blijven ze omgedraaid en krijg je een punt. Als je niet dezelfde draait hij ze weer terug. 
+* De tweede minigame is de Memory. De memory bestaat uit negen kaarten met verschillende dieren erop. Als je 2 dezelfde omdraait blijven ze omgedraaid en krijg je een punt. Als de kaarten niet gelijk zijn draait hij ze weer terug.  
 
-* De laaste minigame is de nootenvanger bij de nootenvanger heb je eekhoorn met een mandje die nootjes moet vangen. Van de taken van boven vallen de nootjes naar beneden. Als je 30 nootjes hebt gevangen win je de game
+* De laatste minigame is de nootenvanger bij de nootenvanger heb je eekhoorn met een mandje die nootjes moet vangen. Van de taken van boven vallen de nootjes naar beneden. Als je 30 nootjes hebt gevangen win je de game
 
 Aan het eind van ieder spel wat je hebt gewonnen krijg je een hint voor het raadsel 
 
