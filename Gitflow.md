@@ -1,7 +1,7 @@
 # Gitflow
 ***
 ## Verantwoordelijkheden:
-* Lead artist:
+* Lead artist: M.I.A.
 * Lead developer: Ruben
 * Scrum master: Quinn
 * GitHub notulist: Cas
