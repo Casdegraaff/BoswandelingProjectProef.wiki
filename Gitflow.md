@@ -1,10 +1,10 @@
 # Gitflow
 ***
 ## Verantwoordelijkheden:
-* Lead artist: M.I.A.
+* Lead artist: Lynn 
 * Lead developer: Ruben
 * Scrum master: Quinn
-* GitHub notulist: Cas
+* GitHub/Notulist: Cas
 ## Waar wij gebruik van hebben gemaakt:
 * ### **Branches** 
   Wij maken voor elke aparte taak een nieuwe branch aan, voor bijvoorbeeld: een nieuwe minigame, art implementatie, score toevoegen aan de games, De applicatie android vriendelijk maken etc.
