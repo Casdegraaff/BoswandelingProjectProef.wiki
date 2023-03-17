@@ -78,10 +78,12 @@ Voor het ontwikkelen van de Scripts hebben wij deze punten gevolgt:
 ## Audio & Sounds
 
 ### Onderdelen:
-1. Muziek voor op de achtergrond
+1. Er is bijvoorbeeld muziek voor op de achtergrond om de game's leuker te maken en om de omgeving te weergeven.
 2. Sound effects voor als je dingen doet in de game bijvoorbeeld een nootje dat in een mand valt.
 
 ### Volgorde
-1. De background muziek wordt gestart op het moment dat de speler op de start knop drukt.
-2. Als je iets oppakt in de game komt er ook een geluid effect om aan te duiden dat je iets hebt gedaan.
-3. Als je het spel hebt uitgespeeld wordt de muziek uitgezet. En wordt de win muziek afgespeelt. 
+1. Online muziek/sound Effects vinden en die downloaden.
+2. Die in de game zetten en die aan linken aan de audio player in de game. 
+3. Dan met de behulp van code maken dat hij speelt op het moment dat de speler op de start knop drukt.
+4. Tijdens het spelen van de game krijg je ook sound effects als je bepaalde doet in de game.
+5. Maken dat als de game klaar is de muziek stopt en je het win muziekje hoort. 
