@@ -78,8 +78,8 @@ Voor het ontwikkelen van de Scripts hebben wij deze punten gevolgt:
 ## Audio & Sounds
 
 ### Onderdelen:
-1. Muziek voor de achtergrond
-2. Sound effects als je dingen doet in de game
+1. Muziek voor op de achtergrond
+2. Sound effects voor als je dingen doet in de game bijvoorbeeld een nootje dat in een mand valt.
 
 ### Volgorde
 1. De background muziek wordt gestart op het moment dat de speler op de start knop drukt.
