@@ -76,3 +76,12 @@ Voor het ontwikkelen van de Scripts hebben wij deze punten gevolgt:
 5. Als de pull request is goedgekeurd wordt hij gemerget met de main branch.
 ***
 ## Audio & Sounds
+
+### Onderdelen:
+1. Muziek voor de achtergrond
+2. Sound effects als je dingen doet in de game
+
+### Volgorde
+1. De background muziek wordt gestart op het moment dat de speler op de start knop drukt.
+2. Als je iets oppakt in de game komt er ook een geluid effect om aan te duiden dat je iets hebt gedaan.
+3. Als je het spel hebt uitgespeeld wordt de muziek uitgezet. En wordt de win muziek afgespeelt. 
